@@ -1,32 +1,56 @@
-#Python Operators
-# Arithmetic Operators : Used for basic mathematical calculations
-#Addition
-sum = 10 + 6
-print(sum)
+# #Python Operators
+# # -- Arithmetic Operators : Used for basic mathematical calculations
+# #Addition
+# sum = 10 + 6
+# print(sum)
 
-#Subtraction
-difference = 10 - 6
-print(difference)
+# #Subtraction
+# difference = 10 - 6
+# print(difference)
 
-#Multiplication
-product = 10 * 6
-print(product)
+# #Multiplication
+# product = 10 * 6
+# print(product)
 
-#Division
-Quotient = 10 / 6
-print(Quotient)
+# #Division
+# Quotient = 10 / 6
+# print(Quotient)
 
-#Floor Division
-result = 10 // 6
-print(result)
+# #Floor Division
+# result = 10 // 6
+# print(result)
 
-#Modulus
-result = 10 % 6
-print(result)
+# #Modulus
+# result = 10 % 6
+# print(result)
 
-#Exponention
-result = 10 ** 6
-print(result)
+# #Exponention
+# result = 10 ** 6
+# print(result)
 
+# -- Comparison Operators : Used to compare two values and return a boolean(True or False)
+#Equal to
+print(10 == 6)
+print(10 == 10)
+
+#Not equal to
+print(10 != 6)
+print(10 != 10)
+
+#Greater than
+print(10 > 6)
+print(6 > 10)
+
+#Less than
+print(10 < 6)
+print(6 < 10)
+
+#Greater than or equal to
+print(10 >= 6)
+print(10 >= 10)
+
+#Less than or equal to
+print(10 <= 6)
+print(10 <= 10)
 
 
