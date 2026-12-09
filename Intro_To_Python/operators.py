@@ -30,27 +30,39 @@
 
 # -- Comparison Operators : Used to compare two values and return a boolean(True or False)
 #Equal to
-print(10 == 6)
-print(10 == 10)
+# print(10 == 6)
+# print(10 == 10)
 
-#Not equal to
-print(10 != 6)
-print(10 != 10)
+# #Not equal to
+# print(10 != 6)
+# print(10 != 10)
 
-#Greater than
-print(10 > 6)
-print(6 > 10)
+# #Greater than
+# print(10 > 6)
+# print(6 > 10)
 
-#Less than
-print(10 < 6)
-print(6 < 10)
+# #Less than
+# print(10 < 6)
+# print(6 < 10)
 
-#Greater than or equal to
-print(10 >= 6)
-print(10 >= 10)
+# #Greater than or equal to
+# print(10 >= 6)
+# print(10 >= 10)
 
-#Less than or equal to
-print(10 <= 6)
-print(10 <= 10)
+# #Less than or equal to
+# print(10 <= 6)
+# print(10 <= 10)
+
+# -- Logical Operators : Used to combine conditional statements
+# and : Returns True if both statements are True
+num1 = 10
+print(num1 > 5 and num1 < 15)
+
+# or : Returns True if at least one if the statements is True
+print(num1 > 5 or num1 < 2)
+
+# not : Reverses the boolean result (True becomes False)
+print(not(num1 > 5 and num1 < 15))
+
 
 
