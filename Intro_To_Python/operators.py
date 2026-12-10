@@ -55,14 +55,18 @@
 
 # -- Logical Operators : Used to combine conditional statements
 # and : Returns True if both statements are True
-num1 = 10
-print(num1 > 5 and num1 < 15)
+# num1 = 10
+# print(num1 > 5 and num1 < 15)
 
-# or : Returns True if at least one if the statements is True
-print(num1 > 5 or num1 < 2)
+# # or : Returns True if at least one if the statements is True
+# print(num1 > 5 or num1 < 2)
 
-# not : Reverses the boolean result (True becomes False)
-print(not(num1 > 5 and num1 < 15))
+# # not : Reverses the boolean result (True becomes False)
+# print(not(num1 > 5 and num1 < 15))
 
+# - Membership Operators : Used to check membership of an element inside a given sequence eg List, Set etc
+fruits = ["Apple","Banana","Orange"]
+print("Apple" in fruits)
+print("Grapes" in fruits)
 
 
