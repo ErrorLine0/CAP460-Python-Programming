@@ -69,4 +69,19 @@ fruits = ["Apple","Banana","Orange"]
 print("Apple" in fruits)
 print("Grapes" in fruits)
 
+# -  Bitwise Operators : Used to perform bit-by-bir operations onbinary numbers
+a = 10
+b = 4
+# Bitwise AND
+print(a & b)
+#Bitwise OR
+print(a | b)
+#Bitwise XOR
+print(a ^ b)
+#Bitwise NOT
+print(~a)
+#Left Shift
+print(a << 2)
+#Right shift
+print(a >> 2)
 
