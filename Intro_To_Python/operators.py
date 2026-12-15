@@ -85,3 +85,10 @@ print(a << 2)
 #Right shift
 print(a >> 2)
 
+# - Identity Operators : Used to check if two variables point to the exact same object in memory not just if they are equal
+a = [1, 2, 3]
+b = a
+c = [1, 2, 3]
+print(a is b)
+print(a is c)
+print(a is not c)
